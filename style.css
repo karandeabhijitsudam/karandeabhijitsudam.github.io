@@ -1,0 +1,185 @@
+/*==================*/
+/* General Styles   */
+/*==================*/
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: #222;
+    color: #fff;
+    padding: 30px 0 10px 0;
+    text-align: center;
+}
+
+nav a {
+    color: #90cdf4;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+    outline: none;
+}
+
+/* Sections */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+}
+
+/* Profile Picture */
+.profile-pic {
+    width: 130px;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto 20px;
+}
+
+/*===========================*/
+/* Flashcards Grid (Homepage)*/
+/*===========================*/
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    max-width: 900px;
+    margin: 20px auto 40px;
+    padding: 0 20px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-decoration: none;
+    color: #222;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover,
+.project-card:focus {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    outline: none;
+}
+
+.project-img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 16px 12px;
+    margin: 0;
+}
+
+/*==============================*/
+/* INDIVIDUAL PROJECT PAGE STYLES*/
+/*==============================*/
+.project-detail, section.project-detail {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+/* Main project image */
+.project-hero {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Lists inside project detail */
+.project-detail ul, section.project-detail ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+/* Back to Portfolio link */
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #90cdf4;
+    text-decoration: none;
+    font-weight: bold;
+}
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Temporary external Notion link styling */
+.external-link {
+    margin-top: 20px;
+    display: inline-block;
+    font-weight: bold;
+    color: #333;
+}
+.external-link a {
+    color: #90cdf4;
+    text-decoration: none;
+}
+.external-link a:hover {
+    text-decoration: underline;
+}
+
+/* Generic img inside project pages */
+.project-detail img, section.project-detail img {
+    display: block;
+    margin: 0 auto 20px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Skills list (homepage and details) */
+ul {
+    list-style: square inside;
+    padding-left: 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #222;
+    color: #bbb;
+    padding: 10px 0;
+    font-size: 0.95em;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 600px) {
+    section,
+    .project-detail,
+    section.project-detail {
+        padding: 10px;
+    }
+    .projects-grid {
+        grid-template-columns: 1fr;
+        padding: 0 5px;
+    }
+}
